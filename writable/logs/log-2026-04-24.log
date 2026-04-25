@@ -1,0 +1,503 @@
+INFO - 2026-04-24 13:49:55 --> CSRF token verified.
+CRITICAL - 2026-04-24 13:49:55 --> Error: Class "App\Models\UserModel" not found
+[Method: POST, Route: loginAction]
+in APPPATH\Controllers\Authcontroller.php on line 10.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\AuthController->loginAction()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\Xampp\\php\\Project_UTS_PaymentGateway_KedaiKopi\\Project_UTS_PaymentGateway_KedaiKopi\\public\\index.php')
+CRITICAL - 2026-04-24 13:49:58 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "v_register.php"
+[Method: GET, Route: register]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('v_register.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('v_register', [], true)
+ 3 APPPATH\Controllers\Authcontroller.php(23): view('v_register')
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\AuthController->register()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\Xampp\\php\\Project_UTS_PaymentGateway_KedaiKopi\\Project_UTS_PaymentGateway_KedaiKopi\\public\\index.php')
+INFO - 2026-04-24 13:50:11 --> CSRF token verified.
+CRITICAL - 2026-04-24 13:50:11 --> Error: Class "App\Models\UserModel" not found
+[Method: POST, Route: loginAction]
+in APPPATH\Controllers\Authcontroller.php on line 10.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\AuthController->loginAction()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\Xampp\\php\\Project_UTS_PaymentGateway_KedaiKopi\\Project_UTS_PaymentGateway_KedaiKopi\\public\\index.php')
+CRITICAL - 2026-04-24 14:26:48 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "v_register.php"
+[Method: GET, Route: register]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('v_register.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('v_register', [], true)
+ 3 APPPATH\Controllers\Authcontroller.php(23): view('v_register')
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\AuthController->register()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\Xampp\\php\\Project_UTS_PaymentGateway_KedaiKopi\\Project_UTS_PaymentGateway_KedaiKopi\\public\\index.php')
+DEBUG - 2026-04-24 14:38:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-24 14:38:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-24 14:38:20 --> CSRF token verified.
+CRITICAL - 2026-04-24 14:38:20 --> Error: Class "App\Models\UserModel" not found
+[Method: POST, Route: loginAction]
+in APPPATH\Controllers\Authcontroller.php on line 10.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\AuthController->loginAction()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\Xampp\\php\\Project_UTS_PaymentGateway_KedaiKopi\\Project_UTS_PaymentGateway_KedaiKopi\\public\\index.php')
+DEBUG - 2026-04-24 14:38:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-24 14:38:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-24 14:39:08 --> CSRF token verified.
+CRITICAL - 2026-04-24 14:39:08 --> Error: Class "App\Models\UserModel" not found
+[Method: POST, Route: loginAction]
+in APPPATH\Controllers\Authcontroller.php on line 10.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\AuthController->loginAction()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\Xampp\\php\\Project_UTS_PaymentGateway_KedaiKopi\\Project_UTS_PaymentGateway_KedaiKopi\\public\\index.php')
+DEBUG - 2026-04-24 14:41:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-24 14:41:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-24 14:43:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-24 14:43:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-24 14:43:19 --> CSRF token verified.
+CRITICAL - 2026-04-24 14:43:19 --> Error: Class "App\Models\UserModel" not found
+[Method: POST, Route: registerAction]
+in APPPATH\Controllers\Authcontroller.php on line 26.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\AuthController->registerAction()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\Xampp\\php\\Project_UTS_PaymentGateway_KedaiKopi\\Project_UTS_PaymentGateway_KedaiKopi\\public\\index.php')
+INFO - 2026-04-24 14:43:25 --> CSRF token verified.
+CRITICAL - 2026-04-24 14:43:25 --> Error: Class "App\Models\UserModel" not found
+[Method: POST, Route: registerAction]
+in APPPATH\Controllers\Authcontroller.php on line 26.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\AuthController->registerAction()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\Xampp\\php\\Project_UTS_PaymentGateway_KedaiKopi\\Project_UTS_PaymentGateway_KedaiKopi\\public\\index.php')
+DEBUG - 2026-04-24 14:44:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-24 14:48:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-24 14:48:16 --> CSRF token verified.
+CRITICAL - 2026-04-24 14:48:16 --> Error: Class "App\Models\UserModel" not found
+[Method: POST, Route: registerAction]
+in APPPATH\Controllers\Authcontroller.php on line 26.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\AuthController->registerAction()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\Xampp\\php\\Project_UTS_PaymentGateway_KedaiKopi\\Project_UTS_PaymentGateway_KedaiKopi\\public\\index.php')
+DEBUG - 2026-04-24 14:48:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-24 14:52:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-24 14:52:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-24 14:52:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-24 14:53:26 --> CSRF token verified.
+CRITICAL - 2026-04-24 14:53:26 --> Error: Class "App\Models\UserModel" not found
+[Method: POST, Route: registerAction]
+in APPPATH\Controllers\Authcontroller.php on line 26.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\AuthController->registerAction()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\Xampp\\php\\Project_UTS_PaymentGateway_KedaiKopi\\Project_UTS_PaymentGateway_KedaiKopi\\public\\index.php')
+DEBUG - 2026-04-24 14:59:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-24 14:59:50 --> CSRF token verified.
+CRITICAL - 2026-04-24 14:59:50 --> Error: Class "App\Models\UserModel" not found
+[Method: POST, Route: registerAction]
+in APPPATH\Controllers\Authcontroller.php on line 26.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\AuthController->registerAction()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\Xampp\\php\\Project_UTS_PaymentGateway_KedaiKopi\\Project_UTS_PaymentGateway_KedaiKopi\\public\\index.php')
+DEBUG - 2026-04-24 15:25:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-24 15:25:38 --> CSRF token verified.
+CRITICAL - 2026-04-24 15:25:38 --> Error: Class "App\Models\UserModel" not found
+[Method: POST, Route: registerAction]
+in APPPATH\Controllers\Authcontroller.php on line 26.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\AuthController->registerAction()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\Xampp\\php\\Project_UTS_PaymentGateway_KedaiKopi\\Project_UTS_PaymentGateway_KedaiKopi\\public\\index.php')
+DEBUG - 2026-04-24 15:25:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-24 15:27:47 --> CodeIgniter\Filters\Exceptions\FilterException: "auth" filter must have a matching alias defined.
+[Method: CLI, Route: routes]
+in SYSTEMPATH\Filters\Filters.php on line 590.
+ 1 SYSTEMPATH\Filters\Filters.php(590): CodeIgniter\Filters\Exceptions\FilterException::forNoAlias('auth')
+ 2 SYSTEMPATH\Filters\Filters.php(641): CodeIgniter\Filters\Filters->enableFilter('auth', 'before')
+ 3 SYSTEMPATH\Commands\Utilities\Routes\FilterFinder.php(58): CodeIgniter\Filters\Filters->enableFilters([...], 'before')
+ 4 SYSTEMPATH\Commands\Utilities\Routes\FilterCollector.php(78): CodeIgniter\Commands\Utilities\Routes\FilterFinder->find('admin/dashboard')
+ 5 SYSTEMPATH\Commands\Utilities\Routes.php(110): CodeIgniter\Commands\Utilities\Routes\FilterCollector->get('GET', 'admin/dashboard')
+ 6 SYSTEMPATH\CLI\Commands.php(74): CodeIgniter\Commands\Utilities\Routes->run([])
+ 7 SYSTEMPATH\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('routes', [])
+ 8 SYSTEMPATH\Boot.php(442): CodeIgniter\CLI\Console->run()
+ 9 SYSTEMPATH\Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+10 ROOTPATH\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+DEBUG - 2026-04-24 15:43:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-24 15:43:16 --> CSRF token verified.
+CRITICAL - 2026-04-24 15:43:16 --> Error: Class "App\Models\UserModel" not found
+[Method: POST, Route: loginAction]
+in APPPATH\Controllers\Authcontroller.php on line 10.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\AuthController->loginAction()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\Xampp\\php\\Project_UTS_PaymentGateway_KedaiKopi\\Project_UTS_PaymentGateway_KedaiKopi\\public\\index.php')
+DEBUG - 2026-04-24 15:43:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-24 16:39:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-24 16:39:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-24 16:39:49 --> CSRF token verified.
+CRITICAL - 2026-04-24 16:39:49 --> Error: Class "App\Models\UserModel" not found
+[Method: POST, Route: registerAction]
+in APPPATH\Controllers\Authcontroller.php on line 26.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\AuthController->registerAction()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\Xampp\\php\\Project_UTS_PaymentGateway_KedaiKopi\\Project_UTS_PaymentGateway_KedaiKopi\\public\\index.php')
+DEBUG - 2026-04-24 17:01:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-24 17:01:25 --> CSRF token verified.
+CRITICAL - 2026-04-24 17:01:25 --> Error: Class "App\Models\UserModel" not found
+[Method: POST, Route: registerAction]
+in APPPATH\Controllers\Authcontroller.php on line 26.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\AuthController->registerAction()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\Xampp\\php\\Project_UTS_PaymentGateway_KedaiKopi\\Project_UTS_PaymentGateway_KedaiKopi\\public\\index.php')
+DEBUG - 2026-04-24 17:02:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-24 17:03:03 --> CSRF token verified.
+ERROR - 2026-04-24 17:03:03 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in D:\Xampp\php\Project_UTS_PaymentGateway_KedaiKopi\Project_UTS_PaymentGateway_KedaiKopi\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 D:\Xampp\php\Project_UTS_PaymentGateway_KedaiKopi\Project_UTS_PaymentGateway_KedaiKopi\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), '', 3306, '', 0)
+#1 D:\Xampp\php\Project_UTS_PaymentGateway_KedaiKopi\Project_UTS_PaymentGateway_KedaiKopi\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 D:\Xampp\php\Project_UTS_PaymentGateway_KedaiKopi\Project_UTS_PaymentGateway_KedaiKopi\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 D:\Xampp\php\Project_UTS_PaymentGateway_KedaiKopi\Project_UTS_PaymentGateway_KedaiKopi\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `us...', Array, false)
+#4 D:\Xampp\php\Project_UTS_PaymentGateway_KedaiKopi\Project_UTS_PaymentGateway_KedaiKopi\system\Model.php(355): CodeIgniter\Database\BaseBuilder->insert()
+#5 D:\Xampp\php\Project_UTS_PaymentGateway_KedaiKopi\Project_UTS_PaymentGateway_KedaiKopi\system\BaseModel.php(899): CodeIgniter\Model->doInsert(Array)
+#6 D:\Xampp\php\Project_UTS_PaymentGateway_KedaiKopi\Project_UTS_PaymentGateway_KedaiKopi\system\Model.php(668): CodeIgniter\BaseModel->insert(Array, false)
+#7 D:\Xampp\php\Project_UTS_PaymentGateway_KedaiKopi\Project_UTS_PaymentGateway_KedaiKopi\system\BaseModel.php(752): CodeIgniter\Model->insert(Array, false)
+#8 D:\Xampp\php\Project_UTS_PaymentGateway_KedaiKopi\Project_UTS_PaymentGateway_KedaiKopi\app\Controllers\Authcontroller.php(27): CodeIgniter\BaseModel->save(Array)
+#9 D:\Xampp\php\Project_UTS_PaymentGateway_KedaiKopi\Project_UTS_PaymentGateway_KedaiKopi\system\CodeIgniter.php(951): App\Controllers\AuthController->registerAction()
+#10 D:\Xampp\php\Project_UTS_PaymentGateway_KedaiKopi\Project_UTS_PaymentGateway_KedaiKopi\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+#11 D:\Xampp\php\Project_UTS_PaymentGateway_KedaiKopi\Project_UTS_PaymentGateway_KedaiKopi\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 D:\Xampp\php\Project_UTS_PaymentGateway_KedaiKopi\Project_UTS_PaymentGateway_KedaiKopi\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#13 D:\Xampp\php\Project_UTS_PaymentGateway_KedaiKopi\Project_UTS_PaymentGateway_KedaiKopi\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 D:\Xampp\php\Project_UTS_PaymentGateway_KedaiKopi\Project_UTS_PaymentGateway_KedaiKopi\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 D:\Xampp\php\Project_UTS_PaymentGateway_KedaiKopi\Project_UTS_PaymentGateway_KedaiKopi\system\rewrite.php(44): require_once('D:\\Xampp\\php\\Pr...')
+#16 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: NO) in D:\Xampp\php\Project_UTS_PaymentGateway_KedaiKopi\Project_UTS_PaymentGateway_KedaiKopi\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 D:\Xampp\php\Project_UTS_PaymentGateway_KedaiKopi\Project_UTS_PaymentGateway_KedaiKopi\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 D:\Xampp\php\Project_UTS_PaymentGateway_KedaiKopi\Project_UTS_PaymentGateway_KedaiKopi\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 D:\Xampp\php\Project_UTS_PaymentGateway_KedaiKopi\Project_UTS_PaymentGateway_KedaiKopi\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `us...', Array, false)
+#3 D:\Xampp\php\Project_UTS_PaymentGateway_KedaiKopi\Project_UTS_PaymentGateway_KedaiKopi\system\Model.php(355): CodeIgniter\Database\BaseBuilder->insert()
+#4 D:\Xampp\php\Project_UTS_PaymentGateway_KedaiKopi\Project_UTS_PaymentGateway_KedaiKopi\system\BaseModel.php(899): CodeIgniter\Model->doInsert(Array)
+#5 D:\Xampp\php\Project_UTS_PaymentGateway_KedaiKopi\Project_UTS_PaymentGateway_KedaiKopi\system\Model.php(668): CodeIgniter\BaseModel->insert(Array, false)
+#6 D:\Xampp\php\Project_UTS_PaymentGateway_KedaiKopi\Project_UTS_PaymentGateway_KedaiKopi\system\BaseModel.php(752): CodeIgniter\Model->insert(Array, false)
+#7 D:\Xampp\php\Project_UTS_PaymentGateway_KedaiKopi\Project_UTS_PaymentGateway_KedaiKopi\app\Controllers\Authcontroller.php(27): CodeIgniter\BaseModel->save(Array)
+#8 D:\Xampp\php\Project_UTS_PaymentGateway_KedaiKopi\Project_UTS_PaymentGateway_KedaiKopi\system\CodeIgniter.php(951): App\Controllers\AuthController->registerAction()
+#9 D:\Xampp\php\Project_UTS_PaymentGateway_KedaiKopi\Project_UTS_PaymentGateway_KedaiKopi\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+#10 D:\Xampp\php\Project_UTS_PaymentGateway_KedaiKopi\Project_UTS_PaymentGateway_KedaiKopi\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\Xampp\php\Project_UTS_PaymentGateway_KedaiKopi\Project_UTS_PaymentGateway_KedaiKopi\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#12 D:\Xampp\php\Project_UTS_PaymentGateway_KedaiKopi\Project_UTS_PaymentGateway_KedaiKopi\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\Xampp\php\Project_UTS_PaymentGateway_KedaiKopi\Project_UTS_PaymentGateway_KedaiKopi\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 D:\Xampp\php\Project_UTS_PaymentGateway_KedaiKopi\Project_UTS_PaymentGateway_KedaiKopi\system\rewrite.php(44): require_once('D:\\Xampp\\php\\Pr...')
+#15 {main}
+CRITICAL - 2026-04-24 17:03:03 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: NO)
+[Method: POST, Route: registerAction]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `users` (`username`, `password`, `role`) VALUES (:username:, :password:, :role:)', [...], false)
+ 3 SYSTEMPATH\Model.php(355): CodeIgniter\Database\BaseBuilder->insert()
+ 4 SYSTEMPATH\BaseModel.php(899): CodeIgniter\Model->doInsert([...])
+ 5 SYSTEMPATH\Model.php(668): CodeIgniter\BaseModel->insert([...], false)
+ 6 SYSTEMPATH\BaseModel.php(752): CodeIgniter\Model->insert([...], false)
+ 7 APPPATH\Controllers\Authcontroller.php(27): CodeIgniter\BaseModel->save([...])
+ 8 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\AuthController->registerAction()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\Xampp\\php\\Project_UTS_PaymentGateway_KedaiKopi\\Project_UTS_PaymentGateway_KedaiKopi\\public\\index.php')
+INFO - 2026-04-24 17:21:21 --> CSRF token verified.
+ERROR - 2026-04-24 17:21:22 --> Unknown column 'role' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `users` (`username`, `password`, `role`) VALUES (\'nuna\', \'$2y$10$ZhmNeDvcJD2xJeQO8E/Vte0tAT/uDbX2daFqCunOtvFoz8UZGYCRi\', \'customer\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `users` (`username`, `password`, `role`) VALUES (\'nuna\', \'$2y$10$ZhmNeDvcJD2xJeQO8E/Vte0tAT/uDbX2daFqCunOtvFoz8UZGYCRi\', \'customer\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `users` (`username`, `password`, `role`) VALUES (\'nuna\', \'$2y$10$ZhmNeDvcJD2xJeQO8E/Vte0tAT/uDbX2daFqCunOtvFoz8UZGYCRi\', \'customer\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `users` (`username`, `password`, `role`) VALUES (:username:, :password:, :role:)', [...], false)
+ 5 SYSTEMPATH\Model.php(355): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(899): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(668): CodeIgniter\BaseModel->insert([...], false)
+ 8 SYSTEMPATH\BaseModel.php(752): CodeIgniter\Model->insert([...], false)
+ 9 APPPATH\Controllers\Authcontroller.php(27): CodeIgniter\BaseModel->save([...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\AuthController->registerAction()
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\Xampp\\php\\Project_UTS_PaymentGateway_KedaiKopi\\Project_UTS_PaymentGateway_KedaiKopi\\public\\index.php')
+CRITICAL - 2026-04-24 17:21:22 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'role' in 'field list'
+[Method: POST, Route: registerAction]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `users` (`username`, `password`, `role`) VALUES (:username:, :password:, :role:)', [...], false)
+ 2 SYSTEMPATH\Model.php(355): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(899): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(668): CodeIgniter\BaseModel->insert([...], false)
+ 5 SYSTEMPATH\BaseModel.php(752): CodeIgniter\Model->insert([...], false)
+ 6 APPPATH\Controllers\Authcontroller.php(27): CodeIgniter\BaseModel->save([...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\AuthController->registerAction()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\Xampp\\php\\Project_UTS_PaymentGateway_KedaiKopi\\Project_UTS_PaymentGateway_KedaiKopi\\public\\index.php')
+CRITICAL - 2026-04-24 17:21:22 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'role' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `users` (`username`, `password`, `role`) VALUES (\'nuna\', \'$2y$10$ZhmNeDvcJD2xJeQO8E/Vte0tAT/uDbX2daFqCunOtvFoz8UZGYCRi\', \'customer\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `users` (`username`, `password`, `role`) VALUES (\'nuna\', \'$2y$10$ZhmNeDvcJD2xJeQO8E/Vte0tAT/uDbX2daFqCunOtvFoz8UZGYCRi\', \'customer\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `users` (`username`, `password`, `role`) VALUES (:username:, :password:, :role:)', [...], false)
+ 4 SYSTEMPATH\Model.php(355): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(899): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(668): CodeIgniter\BaseModel->insert([...], false)
+ 7 SYSTEMPATH\BaseModel.php(752): CodeIgniter\Model->insert([...], false)
+ 8 APPPATH\Controllers\Authcontroller.php(27): CodeIgniter\BaseModel->save([...])
+ 9 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\AuthController->registerAction()
+10 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+11 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\Xampp\\php\\Project_UTS_PaymentGateway_KedaiKopi\\Project_UTS_PaymentGateway_KedaiKopi\\public\\index.php')
+CRITICAL - 2026-04-24 17:21:22 --> [Caused by] mysqli_sql_exception: Unknown column 'role' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `users` (`username`, `password`, `role`) VALUES (\'nuna\', \'$2y$10$ZhmNeDvcJD2xJeQO8E/Vte0tAT/uDbX2daFqCunOtvFoz8UZGYCRi\', \'customer\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `users` (`username`, `password`, `role`) VALUES (\'nuna\', \'$2y$10$ZhmNeDvcJD2xJeQO8E/Vte0tAT/uDbX2daFqCunOtvFoz8UZGYCRi\', \'customer\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `users` (`username`, `password`, `role`) VALUES (\'nuna\', \'$2y$10$ZhmNeDvcJD2xJeQO8E/Vte0tAT/uDbX2daFqCunOtvFoz8UZGYCRi\', \'customer\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `users` (`username`, `password`, `role`) VALUES (:username:, :password:, :role:)', [...], false)
+ 5 SYSTEMPATH\Model.php(355): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(899): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(668): CodeIgniter\BaseModel->insert([...], false)
+ 8 SYSTEMPATH\BaseModel.php(752): CodeIgniter\Model->insert([...], false)
+ 9 APPPATH\Controllers\Authcontroller.php(27): CodeIgniter\BaseModel->save([...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\AuthController->registerAction()
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\Xampp\\php\\Project_UTS_PaymentGateway_KedaiKopi\\Project_UTS_PaymentGateway_KedaiKopi\\public\\index.php')
+DEBUG - 2026-04-24 17:21:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-24 17:21:31 --> CSRF token verified.
+ERROR - 2026-04-24 17:21:31 --> Unknown column 'role' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `users` (`username`, `password`, `role`) VALUES (\'nuna\', \'$2y$10$ngLPjcvf6Q9nNaf7jyg5NeJLLp3euGxGI4mavAPw7kUtO1s8TTbPu\', \'customer\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `users` (`username`, `password`, `role`) VALUES (\'nuna\', \'$2y$10$ngLPjcvf6Q9nNaf7jyg5NeJLLp3euGxGI4mavAPw7kUtO1s8TTbPu\', \'customer\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `users` (`username`, `password`, `role`) VALUES (\'nuna\', \'$2y$10$ngLPjcvf6Q9nNaf7jyg5NeJLLp3euGxGI4mavAPw7kUtO1s8TTbPu\', \'customer\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `users` (`username`, `password`, `role`) VALUES (:username:, :password:, :role:)', [...], false)
+ 5 SYSTEMPATH\Model.php(355): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(899): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(668): CodeIgniter\BaseModel->insert([...], false)
+ 8 SYSTEMPATH\BaseModel.php(752): CodeIgniter\Model->insert([...], false)
+ 9 APPPATH\Controllers\Authcontroller.php(27): CodeIgniter\BaseModel->save([...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\AuthController->registerAction()
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\Xampp\\php\\Project_UTS_PaymentGateway_KedaiKopi\\Project_UTS_PaymentGateway_KedaiKopi\\public\\index.php')
+CRITICAL - 2026-04-24 17:21:31 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'role' in 'field list'
+[Method: POST, Route: registerAction]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `users` (`username`, `password`, `role`) VALUES (:username:, :password:, :role:)', [...], false)
+ 2 SYSTEMPATH\Model.php(355): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(899): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(668): CodeIgniter\BaseModel->insert([...], false)
+ 5 SYSTEMPATH\BaseModel.php(752): CodeIgniter\Model->insert([...], false)
+ 6 APPPATH\Controllers\Authcontroller.php(27): CodeIgniter\BaseModel->save([...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\AuthController->registerAction()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\Xampp\\php\\Project_UTS_PaymentGateway_KedaiKopi\\Project_UTS_PaymentGateway_KedaiKopi\\public\\index.php')
+CRITICAL - 2026-04-24 17:21:31 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'role' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `users` (`username`, `password`, `role`) VALUES (\'nuna\', \'$2y$10$ngLPjcvf6Q9nNaf7jyg5NeJLLp3euGxGI4mavAPw7kUtO1s8TTbPu\', \'customer\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `users` (`username`, `password`, `role`) VALUES (\'nuna\', \'$2y$10$ngLPjcvf6Q9nNaf7jyg5NeJLLp3euGxGI4mavAPw7kUtO1s8TTbPu\', \'customer\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `users` (`username`, `password`, `role`) VALUES (:username:, :password:, :role:)', [...], false)
+ 4 SYSTEMPATH\Model.php(355): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(899): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(668): CodeIgniter\BaseModel->insert([...], false)
+ 7 SYSTEMPATH\BaseModel.php(752): CodeIgniter\Model->insert([...], false)
+ 8 APPPATH\Controllers\Authcontroller.php(27): CodeIgniter\BaseModel->save([...])
+ 9 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\AuthController->registerAction()
+10 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+11 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\Xampp\\php\\Project_UTS_PaymentGateway_KedaiKopi\\Project_UTS_PaymentGateway_KedaiKopi\\public\\index.php')
+CRITICAL - 2026-04-24 17:21:31 --> [Caused by] mysqli_sql_exception: Unknown column 'role' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `users` (`username`, `password`, `role`) VALUES (\'nuna\', \'$2y$10$ngLPjcvf6Q9nNaf7jyg5NeJLLp3euGxGI4mavAPw7kUtO1s8TTbPu\', \'customer\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `users` (`username`, `password`, `role`) VALUES (\'nuna\', \'$2y$10$ngLPjcvf6Q9nNaf7jyg5NeJLLp3euGxGI4mavAPw7kUtO1s8TTbPu\', \'customer\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `users` (`username`, `password`, `role`) VALUES (\'nuna\', \'$2y$10$ngLPjcvf6Q9nNaf7jyg5NeJLLp3euGxGI4mavAPw7kUtO1s8TTbPu\', \'customer\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `users` (`username`, `password`, `role`) VALUES (:username:, :password:, :role:)', [...], false)
+ 5 SYSTEMPATH\Model.php(355): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(899): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(668): CodeIgniter\BaseModel->insert([...], false)
+ 8 SYSTEMPATH\BaseModel.php(752): CodeIgniter\Model->insert([...], false)
+ 9 APPPATH\Controllers\Authcontroller.php(27): CodeIgniter\BaseModel->save([...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\AuthController->registerAction()
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\Xampp\\php\\Project_UTS_PaymentGateway_KedaiKopi\\Project_UTS_PaymentGateway_KedaiKopi\\public\\index.php')
+DEBUG - 2026-04-24 17:22:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-24 17:22:07 --> CSRF token verified.
+ERROR - 2026-04-24 17:22:07 --> Unknown column 'role' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `users` (`username`, `password`, `role`) VALUES (\'nuna\', \'$2y$10$/Y5je6o0aM0XalIEH0A2k.dd3AuqAwx6eoxFa1aZdXJ4mIVh51CzW\', \'customer\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `users` (`username`, `password`, `role`) VALUES (\'nuna\', \'$2y$10$/Y5je6o0aM0XalIEH0A2k.dd3AuqAwx6eoxFa1aZdXJ4mIVh51CzW\', \'customer\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `users` (`username`, `password`, `role`) VALUES (\'nuna\', \'$2y$10$/Y5je6o0aM0XalIEH0A2k.dd3AuqAwx6eoxFa1aZdXJ4mIVh51CzW\', \'customer\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `users` (`username`, `password`, `role`) VALUES (:username:, :password:, :role:)', [...], false)
+ 5 SYSTEMPATH\Model.php(355): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(899): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(668): CodeIgniter\BaseModel->insert([...], false)
+ 8 SYSTEMPATH\BaseModel.php(752): CodeIgniter\Model->insert([...], false)
+ 9 APPPATH\Controllers\Authcontroller.php(27): CodeIgniter\BaseModel->save([...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\AuthController->registerAction()
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\Xampp\\php\\Project_UTS_PaymentGateway_KedaiKopi\\Project_UTS_PaymentGateway_KedaiKopi\\public\\index.php')
+CRITICAL - 2026-04-24 17:22:07 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'role' in 'field list'
+[Method: POST, Route: registerAction]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `users` (`username`, `password`, `role`) VALUES (:username:, :password:, :role:)', [...], false)
+ 2 SYSTEMPATH\Model.php(355): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(899): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(668): CodeIgniter\BaseModel->insert([...], false)
+ 5 SYSTEMPATH\BaseModel.php(752): CodeIgniter\Model->insert([...], false)
+ 6 APPPATH\Controllers\Authcontroller.php(27): CodeIgniter\BaseModel->save([...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\AuthController->registerAction()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\Xampp\\php\\Project_UTS_PaymentGateway_KedaiKopi\\Project_UTS_PaymentGateway_KedaiKopi\\public\\index.php')
+CRITICAL - 2026-04-24 17:22:07 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'role' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `users` (`username`, `password`, `role`) VALUES (\'nuna\', \'$2y$10$/Y5je6o0aM0XalIEH0A2k.dd3AuqAwx6eoxFa1aZdXJ4mIVh51CzW\', \'customer\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `users` (`username`, `password`, `role`) VALUES (\'nuna\', \'$2y$10$/Y5je6o0aM0XalIEH0A2k.dd3AuqAwx6eoxFa1aZdXJ4mIVh51CzW\', \'customer\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `users` (`username`, `password`, `role`) VALUES (:username:, :password:, :role:)', [...], false)
+ 4 SYSTEMPATH\Model.php(355): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(899): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(668): CodeIgniter\BaseModel->insert([...], false)
+ 7 SYSTEMPATH\BaseModel.php(752): CodeIgniter\Model->insert([...], false)
+ 8 APPPATH\Controllers\Authcontroller.php(27): CodeIgniter\BaseModel->save([...])
+ 9 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\AuthController->registerAction()
+10 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+11 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\Xampp\\php\\Project_UTS_PaymentGateway_KedaiKopi\\Project_UTS_PaymentGateway_KedaiKopi\\public\\index.php')
+CRITICAL - 2026-04-24 17:22:07 --> [Caused by] mysqli_sql_exception: Unknown column 'role' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `users` (`username`, `password`, `role`) VALUES (\'nuna\', \'$2y$10$/Y5je6o0aM0XalIEH0A2k.dd3AuqAwx6eoxFa1aZdXJ4mIVh51CzW\', \'customer\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `users` (`username`, `password`, `role`) VALUES (\'nuna\', \'$2y$10$/Y5je6o0aM0XalIEH0A2k.dd3AuqAwx6eoxFa1aZdXJ4mIVh51CzW\', \'customer\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `users` (`username`, `password`, `role`) VALUES (\'nuna\', \'$2y$10$/Y5je6o0aM0XalIEH0A2k.dd3AuqAwx6eoxFa1aZdXJ4mIVh51CzW\', \'customer\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `users` (`username`, `password`, `role`) VALUES (:username:, :password:, :role:)', [...], false)
+ 5 SYSTEMPATH\Model.php(355): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(899): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(668): CodeIgniter\BaseModel->insert([...], false)
+ 8 SYSTEMPATH\BaseModel.php(752): CodeIgniter\Model->insert([...], false)
+ 9 APPPATH\Controllers\Authcontroller.php(27): CodeIgniter\BaseModel->save([...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\AuthController->registerAction()
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\Xampp\\php\\Project_UTS_PaymentGateway_KedaiKopi\\Project_UTS_PaymentGateway_KedaiKopi\\public\\index.php')
+DEBUG - 2026-04-24 17:29:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-24 17:29:50 --> CSRF token verified.
+DEBUG - 2026-04-24 17:29:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-24 17:29:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-24 17:30:01 --> CSRF token verified.
+DEBUG - 2026-04-24 17:30:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-24 17:30:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-24 17:31:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-24 17:31:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-24 17:31:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-24 17:31:36 --> CSRF token verified.
+DEBUG - 2026-04-24 17:31:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-24 17:31:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-24 17:31:44 --> CSRF token verified.
+DEBUG - 2026-04-24 17:31:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-24 17:35:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-24 17:36:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-24 18:09:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-24 18:10:26 --> CSRF token verified.
+DEBUG - 2026-04-24 18:10:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-24 18:10:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-24 18:10:38 --> CSRF token verified.
+DEBUG - 2026-04-24 18:10:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-24 18:10:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-24 18:10:49 --> CSRF token verified.
+DEBUG - 2026-04-24 18:10:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-24 18:10:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-24 18:10:56 --> CSRF token verified.
+DEBUG - 2026-04-24 18:10:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
